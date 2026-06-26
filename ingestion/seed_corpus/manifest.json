@@ -1,0 +1,42 @@
+[
+  {
+    "source_id": "cgst-act-s16",
+    "doc_type": "act",
+    "section_id": "16",
+    "circular_id": null,
+    "filename": "cgst_act_s16.txt",
+    "title": "CGST Act Section 16 - Eligibility and conditions for taking input tax credit",
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "source_id": "cgst-act-s17",
+    "doc_type": "act",
+    "section_id": "17",
+    "circular_id": null,
+    "filename": "cgst_act_s17.txt",
+    "title": "CGST Act Section 17 - Apportionment of credit and blocked credits",
+    "effective_from": "2017-07-01",
+    "effective_to": null
+  },
+  {
+    "source_id": "cgst-act-s42-s43",
+    "doc_type": "act",
+    "section_id": "42-43",
+    "circular_id": null,
+    "filename": "cgst_act_s42_s43.txt",
+    "title": "CGST Act Sections 42 & 43 - Matching, reversal and reclaim of ITC",
+    "effective_from": "2017-07-01",
+    "effective_to": "2022-12-31"
+  },
+  {
+    "source_id": "circular-183-2022",
+    "doc_type": "circular",
+    "section_id": null,
+    "circular_id": "183/2022",
+    "filename": "circular_183_2022.txt",
+    "title": "Circular No. 183/15/2022-GST - ITC timing mismatch clarification for FY 2017-18 and 2018-19",
+    "effective_from": "2022-12-27",
+    "effective_to": null
+  }
+]

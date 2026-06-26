@@ -1,0 +1,41 @@
+Section 17 - Apportionment of credit and blocked credits
+
+(1) Where the goods or services or both are used by the registered person partly for the purpose of any business and partly for other purposes, the amount of credit shall be restricted to so much of the input tax as is attributable to the purposes of his business.
+
+(2) Where the goods or services or both are used by the registered person partly for effecting taxable supplies including zero-rated supplies under this Act or under the Integrated Goods and Services Tax Act and partly for effecting exempt supplies under the said Acts, the amount of credit shall be restricted to so much of the input tax as is attributable to the said taxable supplies including zero-rated supplies.
+
+(3) The value of exempt supply under sub-section (2) shall be such as may be prescribed, and shall include supplies in respect of which the recipient is not entitled to avail of the benefit of input tax credit by reason of the provisions of sub-section (5) of section 17.
+
+(4) A banking company or a financial institution including a non-banking financial company, engaged in supplying services by way of accepting deposits, extending loans or advances shall have the option to either comply with the provisions of sub-section (2), or avail of, every month, an amount equal to fifty per cent. of the eligible input tax credit on inputs, capital goods and input services in that month and the rest shall lapse.
+
+(5) Notwithstanding anything contained in sub-section (1) of section 16 and subsection (1) of section 18, input tax credit shall not be available in respect of the following, namely:-
+
+(a) motor vehicles and other conveyances except when they are used—
+    (i) for making the following taxable supplies, namely:-
+        (A) further supply of such motor vehicles or conveyances; or
+        (B) transportation of passengers; or
+        (C) imparting training on driving, flying, navigating such motor vehicles or conveyances;
+    (ii) for transportation of goods;
+
+(b) the following supply of goods or services or both—
+    (i) food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery, leasing, renting or hiring of motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa) except when used for the purposes specified therein, life insurance and health insurance:
+    Provided that the input tax credit in respect of such goods or services or both shall be available where an inward supply of such goods or services or both is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as an element of a taxable composite or mixed supply;
+
+(c) works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service;
+
+(d) goods or services or both received by a taxable person for construction of an immovable property (other than plant or machinery) on his own account including when such goods or services or both are used in the course or furtherance of business.
+Explanation: For the purposes of clauses (c) and (d), the expression "construction" includes re-construction, renovation, additions or alterations or repairs, to the extent of capitalisation, to the said immovable property;
+
+(e) goods or services or both on which tax has been paid under section 10;
+
+(f) goods or services or both received by a non-resident taxable person except on goods imported by him;
+
+(g) goods or services or both used for personal consumption;
+
+(h) goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples; and
+
+(i) any tax paid in accordance with the provisions of sections 74, 129 and 130.
+
+(6) The Government may prescribe the manner in which the credit referred to in sub-sections (1) and (2) may be attributed.
+
+Explanation: For the purposes of this Chapter and Chapter VI, the expression "plant and machinery" means apparatus, equipment, and machinery fixed to earth by foundation or structural support that are used for making outward supply of goods or services or both and includes such foundation and structural supports but excludes land, building or any other civil structures; telecommunication towers; and pipelines laid outside the factory premises.

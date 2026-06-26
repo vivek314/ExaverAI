@@ -1,0 +1,242 @@
+{
+  "client_id": "00000000-0000-0000-0000-000000000001",
+  "period": "2023-11",
+  "gstr_type": "2B",
+  "summary": {
+    "total_invoices_register": 17,
+    "total_invoices_gstr": 13,
+    "matched": 5,
+    "matched_fuzzy": 2,
+    "mismatched": 2,
+    "timing_difference": 3,
+    "missing_in_register": 3,
+    "missing_in_gstr": 3,
+    "rcm": 2
+  },
+  "rows": [
+    {
+      "gstin": "27AAPFU0939F1ZV",
+      "invoice_no": "INV001",
+      "invoice_date": "2023-11-05",
+      "period": "2023-11",
+      "match_type": "MATCHED",
+      "register_amount": "10000",
+      "gstr_amount": "10000",
+      "diff": "0",
+      "cause": ""
+    },
+    {
+      "gstin": "27AAPFU0939F1ZV",
+      "invoice_no": "INV002",
+      "invoice_date": "2023-11-10",
+      "period": "2023-11",
+      "match_type": "MATCHED",
+      "register_amount": "20000",
+      "gstr_amount": "20000",
+      "diff": "0",
+      "cause": ""
+    },
+    {
+      "gstin": "29AAACR5055K1Z5",
+      "invoice_no": "INV101",
+      "invoice_date": "2023-11-12",
+      "period": "2023-11",
+      "match_type": "MATCHED",
+      "register_amount": "5000",
+      "gstr_amount": "5000",
+      "diff": "0",
+      "cause": ""
+    },
+    {
+      "gstin": "29AAACR5055K1Z5",
+      "invoice_no": "INV102",
+      "invoice_date": "2023-11-15",
+      "period": "2023-11",
+      "match_type": "MATCHED",
+      "register_amount": "8000",
+      "gstr_amount": "8000",
+      "diff": "0",
+      "cause": ""
+    },
+    {
+      "gstin": "33AADCB2230M1ZP",
+      "invoice_no": "INV201",
+      "invoice_date": "2023-11-20",
+      "period": "2023-11",
+      "match_type": "MATCHED",
+      "register_amount": "15000",
+      "gstr_amount": "15000",
+      "diff": "0",
+      "cause": ""
+    },
+    {
+      "gstin": "27AAPFU0939F1ZV",
+      "invoice_no": "INV/2023-24/003",
+      "invoice_date": "2023-11-08",
+      "period": "2023-11",
+      "match_type": "MATCHED_FUZZY",
+      "register_amount": "12000",
+      "gstr_amount": "12010",
+      "diff": "-10",
+      "cause": "fuzzy_match"
+    },
+    {
+      "gstin": "29AAACR5055K1Z5",
+      "invoice_no": "INV-103",
+      "invoice_date": "2023-11-18",
+      "period": "2023-11",
+      "match_type": "MATCHED_FUZZY",
+      "register_amount": "7500",
+      "gstr_amount": "7490",
+      "diff": "10",
+      "cause": "fuzzy_match"
+    },
+    {
+      "gstin": "33AADCB2230M1ZP",
+      "invoice_no": "INV202",
+      "invoice_date": "2023-11-22",
+      "period": "2023-11",
+      "match_type": "MISMATCHED",
+      "register_amount": "9500",
+      "gstr_amount": "9000",
+      "diff": "500",
+      "cause": "amount_mismatch"
+    },
+    {
+      "gstin": "27AAPFU0939F1ZV",
+      "invoice_no": "INV004",
+      "invoice_date": "2023-11-25",
+      "period": "2023-11",
+      "match_type": "MISMATCHED",
+      "register_amount": "11000",
+      "gstr_amount": "10500",
+      "diff": "500",
+      "cause": "amount_mismatch"
+    },
+    {
+      "gstin": "29AAACR5055K1Z5",
+      "invoice_no": "INV104",
+      "invoice_date": "2023-11-28",
+      "period": "2023-11",
+      "match_type": "TIMING_DIFFERENCE",
+      "register_amount": "6000",
+      "gstr_amount": "6000",
+      "diff": "0",
+      "cause": "timing_difference"
+    },
+    {
+      "gstin": "33AADCB2230M1ZP",
+      "invoice_no": "INV203",
+      "invoice_date": "2023-11-30",
+      "period": "2023-11",
+      "match_type": "TIMING_DIFFERENCE",
+      "register_amount": "4500",
+      "gstr_amount": "4500",
+      "diff": "0",
+      "cause": "timing_difference"
+    },
+    {
+      "gstin": "27AAPFU0939F1ZV",
+      "invoice_no": "INV000",
+      "invoice_date": "2023-10-31",
+      "period": "2023-11",
+      "match_type": "TIMING_DIFFERENCE",
+      "register_amount": "3000",
+      "gstr_amount": "3000",
+      "diff": "0",
+      "cause": "timing_difference"
+    },
+    {
+      "gstin": "33AADCB2230M1ZP",
+      "invoice_no": "INV204",
+      "invoice_date": "2023-11-14",
+      "period": "2023-11",
+      "match_type": "MISSING_IN_GSTR",
+      "register_amount": "2500",
+      "gstr_amount": null,
+      "diff": "2500",
+      "cause": "missing_in_gstr"
+    },
+    {
+      "gstin": "29AAACR5055K1Z5",
+      "invoice_no": "INV105",
+      "invoice_date": "2023-11-16",
+      "period": "2023-11",
+      "match_type": "MISSING_IN_GSTR",
+      "register_amount": "1800",
+      "gstr_amount": null,
+      "diff": "1800",
+      "cause": "missing_in_gstr"
+    },
+    {
+      "gstin": "27AAPFU0939F1ZV",
+      "invoice_no": "INV005",
+      "invoice_date": "2023-11-19",
+      "period": "2023-11",
+      "match_type": "MISSING_IN_GSTR",
+      "register_amount": "3200",
+      "gstr_amount": null,
+      "diff": "3200",
+      "cause": "missing_in_gstr"
+    },
+    {
+      "gstin": "24AAACP1234D1ZN",
+      "invoice_no": "EXT001",
+      "invoice_date": "2023-11-05",
+      "period": "2023-11",
+      "match_type": "MISSING_IN_REGISTER",
+      "register_amount": null,
+      "gstr_amount": "10000",
+      "diff": "-10000",
+      "cause": "missing_in_register"
+    },
+    {
+      "gstin": "24AAACP1234D1ZN",
+      "invoice_no": "EXT002",
+      "invoice_date": "2023-11-12",
+      "period": "2023-11",
+      "match_type": "MISSING_IN_REGISTER",
+      "register_amount": null,
+      "gstr_amount": "5000",
+      "diff": "-5000",
+      "cause": "missing_in_register"
+    },
+    {
+      "gstin": "24AAACP1234D1ZN",
+      "invoice_no": "EXT003",
+      "invoice_date": "2023-11-25",
+      "period": "2023-11",
+      "match_type": "MISSING_IN_REGISTER",
+      "register_amount": null,
+      "gstr_amount": "3000",
+      "diff": "-3000",
+      "cause": "missing_in_register"
+    },
+    {
+      "gstin": "00NOOOO0000N0ZO",
+      "invoice_no": "RCM001",
+      "invoice_date": "2023-11-10",
+      "period": "2023-11",
+      "match_type": "RCM",
+      "register_amount": "5000",
+      "gstr_amount": null,
+      "diff": "5000",
+      "cause": "rcm"
+    },
+    {
+      "gstin": "00NOOOO0000N0ZO",
+      "invoice_no": "RCM002",
+      "invoice_date": "2023-11-20",
+      "period": "2023-11",
+      "match_type": "RCM",
+      "register_amount": "8000",
+      "gstr_amount": null,
+      "diff": "8000",
+      "cause": "rcm"
+    }
+  ],
+  "total_taxable_register": "132000",
+  "total_taxable_gstr": "128500",
+  "total_taxable_diff": "3500",
+  "arithmetic_check": true
+}

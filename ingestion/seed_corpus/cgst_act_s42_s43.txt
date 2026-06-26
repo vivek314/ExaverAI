@@ -1,0 +1,50 @@
+Section 42 - Matching, reversal and reclaim of input tax credit
+
+[Note: Sections 42 and 43 were suspended via Notification No. 49/2019-CT dated 9.10.2019 and effectively replaced by Section 16(2)(aa) inserted by Finance Act 2021. The below is the original statutory text preserved for historical reference.]
+
+(1) The details of every inward supply furnished by a registered person (hereafter referred to in this section as the "recipient") for a tax period shall, in such manner and within such time as may be prescribed, be matched—
+(a) with the corresponding details of outward supply furnished by the corresponding registered person (hereafter referred to in this section as the "supplier") in his valid return for the same tax period or any preceding tax period;
+(b) with the integrated goods and services tax paid under section 3 of the Customs Tariff Act, 1975 in respect of goods imported by him; and
+(c) for duplication of claims of input tax credit.
+
+(2) The claim of input tax credit in respect of invoices or debit notes relating to inward supply that match with the details of corresponding outward supply or with the integrated goods and services tax paid under section 3 of the Customs Tariff Act, 1975 in respect of goods imported by him shall be finally accepted and such acceptance shall be communicated, in such manner as may be prescribed, to the recipient.
+
+(3) Where the input tax credit claimed by a recipient in respect of an inward supply is in excess of the tax declared by the supplier for the same supply or the outward supply is not declared by the supplier in his valid returns, the discrepancy shall be communicated to both such persons in such manner as may be prescribed.
+
+(4) The duplication of claims of input tax credit shall be communicated to the recipient in such manner as may be prescribed.
+
+(5) The amount in respect of which any discrepancy is communicated under sub-section (3) and which is not rectified by the supplier in his valid return for the month in which discrepancy is communicated shall be added to the output tax liability of the recipient, in such manner as may be prescribed, in his return for the month succeeding the month in which the discrepancy is communicated.
+
+(6) The amount claimed as input tax credit that is found to be in excess on account of duplication of claims shall be added to the output tax liability of the recipient in his return for the month in which the duplication is communicated.
+
+(7) The recipient shall be eligible to reduce, from his output tax liability, the amount added in accordance with sub-section (5), if the supplier declares the details of the invoice or debit note in his valid return within the time specified in sub-section (9) of section 39.
+
+(8) A supplier or recipient aggrieved by any communication made under sub-section (3) may represent to a designated officer, and such officer shall, in such manner as may be prescribed, decide the matter.
+
+(9) The amount reduced from the output tax liability in accordance with sub-section (7) shall be credited to the electronic credit ledger of the recipient.
+
+(10) The amount of input tax credit relating to invoices or debit notes in respect of which any discrepancy is communicated under sub-section (3) and which is not rectified by the supplier shall not be eligible to be used for discharging any output tax liability.
+
+Section 43 - Matching, reversal and reclaim of reduction in output tax liability
+
+(1) The details of every credit note relating to outward supply furnished by a registered person (hereafter referred to in this section as the "supplier") for a tax period shall, in such manner and within such time as may be prescribed, be matched—
+(a) with the corresponding reduction in the claim for input tax credit by the corresponding registered person (hereafter referred to in this section as the "recipient") in his valid return for the same tax period or any preceding tax period; and
+(b) for duplication of claims for reduction in output tax liability.
+
+(2) The claim for reduction in output tax liability by the supplier that matches with the corresponding reduction in the claim for input tax credit by the recipient shall be finally accepted and such acceptance shall be communicated, in such manner as may be prescribed, to the supplier.
+
+(3) Where the reduction in output tax liability claimed by a supplier in respect of outward supply is in excess of the reduction in the claim for input tax credit by the corresponding recipient, or the corresponding credit note is not declared by the recipient in his valid returns, the discrepancy shall be communicated to both such persons in such manner as may be prescribed.
+
+(4) The duplication of claims for reduction in output tax liability shall be communicated to the supplier in such manner as may be prescribed.
+
+(5) The amount in respect of which any discrepancy is communicated under sub-section (3) and which is not rectified by the recipient in his valid return for the month in which discrepancy is communicated shall be added to the output tax liability of the supplier, in such manner as may be prescribed, in his return for the month succeeding the month in which the discrepancy is communicated.
+
+(6) The amount claimed as reduction in output tax liability found to be in excess on account of duplication of claims shall be added to the output tax liability of the supplier in his return for the month in which the duplication is communicated.
+
+(7) The supplier shall be eligible to reduce, from his output tax liability, the amount added in accordance with sub-section (5) if the recipient declares the details of the credit note in his valid return within the time specified in sub-section (9) of section 39.
+
+(8) A supplier or recipient aggrieved by any communication made under sub-section (3) may represent to a designated officer, and such officer shall, in such manner as may be prescribed, decide the matter.
+
+(9) The amount reduced from output tax liability in accordance with sub-section (7) shall be credited to the electronic tax liability register of the supplier.
+
+Implementation note: CGST (Amendment) Act, 2018 substituted Section 16(2)(c) to allow ITC where tax has been paid by the supplier, even without invoice-level matching. Finance Act, 2021 inserted Section 16(2)(aa) requiring reflection in GSTR-2B as an additional eligibility condition, effectively operationalising a matching mechanism without the original §42/§43 framework.

@@ -1,0 +1,136 @@
+{
+  "filings": [
+    {
+      "fp": "112023",
+      "gstin": "27AAAAA0000A1Z5",
+      "b2b": [
+        {
+          "ctin": "27AAPFU0939F1ZV",
+          "inv": [
+            {
+              "inum": "INV001",
+              "idt": "05-11-2023",
+              "val": 11800,
+              "itms": [{"num": 1, "itm_det": {"txval": 10000, "igst": 0, "cgst": 900, "sgst": 900}}]
+            },
+            {
+              "inum": "INV002",
+              "idt": "10-11-2023",
+              "val": 23600,
+              "itms": [{"num": 1, "itm_det": {"txval": 20000, "igst": 3600, "cgst": 0, "sgst": 0}}]
+            },
+            {
+              "inum": "INV202324003",
+              "idt": "08-11-2023",
+              "val": 14172,
+              "itms": [{"num": 1, "itm_det": {"txval": 12010, "igst": 0, "cgst": 1081, "sgst": 1081}}]
+            },
+            {
+              "inum": "INV004",
+              "idt": "25-11-2023",
+              "val": 12390,
+              "itms": [{"num": 1, "itm_det": {"txval": 10500, "igst": 1890, "cgst": 0, "sgst": 0}}]
+            },
+            {
+              "inum": "INV000",
+              "idt": "31-10-2023",
+              "val": 3540,
+              "itms": [{"num": 1, "itm_det": {"txval": 3000, "igst": 0, "cgst": 270, "sgst": 270}}]
+            }
+          ]
+        },
+        {
+          "ctin": "29AAACR5055K1Z5",
+          "inv": [
+            {
+              "inum": "INV101",
+              "idt": "12-11-2023",
+              "val": 5900,
+              "itms": [{"num": 1, "itm_det": {"txval": 5000, "igst": 0, "cgst": 450, "sgst": 450}}]
+            },
+            {
+              "inum": "INV102",
+              "idt": "15-11-2023",
+              "val": 9440,
+              "itms": [{"num": 1, "itm_det": {"txval": 8000, "igst": 1440, "cgst": 0, "sgst": 0}}]
+            },
+            {
+              "inum": "INV103",
+              "idt": "18-11-2023",
+              "val": 8839,
+              "itms": [{"num": 1, "itm_det": {"txval": 7490, "igst": 0, "cgst": 675, "sgst": 674}}]
+            }
+          ]
+        },
+        {
+          "ctin": "33AADCB2230M1ZP",
+          "inv": [
+            {
+              "inum": "INV201",
+              "idt": "20-11-2023",
+              "val": 17700,
+              "itms": [{"num": 1, "itm_det": {"txval": 15000, "igst": 0, "cgst": 1350, "sgst": 1350}}]
+            },
+            {
+              "inum": "INV202",
+              "idt": "22-11-2023",
+              "val": 10620,
+              "itms": [{"num": 1, "itm_det": {"txval": 9000, "igst": 0, "cgst": 810, "sgst": 810}}]
+            }
+          ]
+        },
+        {
+          "ctin": "24AAACP1234D1ZN",
+          "inv": [
+            {
+              "inum": "EXT001",
+              "idt": "05-11-2023",
+              "val": 11800,
+              "itms": [{"num": 1, "itm_det": {"txval": 10000, "igst": 1800, "cgst": 0, "sgst": 0}}]
+            },
+            {
+              "inum": "EXT002",
+              "idt": "12-11-2023",
+              "val": 5900,
+              "itms": [{"num": 1, "itm_det": {"txval": 5000, "igst": 900, "cgst": 0, "sgst": 0}}]
+            },
+            {
+              "inum": "EXT003",
+              "idt": "25-11-2023",
+              "val": 3540,
+              "itms": [{"num": 1, "itm_det": {"txval": 3000, "igst": 540, "cgst": 0, "sgst": 0}}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "fp": "122023",
+      "gstin": "27AAAAA0000A1Z5",
+      "b2b": [
+        {
+          "ctin": "29AAACR5055K1Z5",
+          "inv": [
+            {
+              "inum": "INV104",
+              "idt": "28-11-2023",
+              "val": 7080,
+              "itms": [{"num": 1, "itm_det": {"txval": 6000, "igst": 0, "cgst": 540, "sgst": 540}}]
+            }
+          ]
+        },
+        {
+          "ctin": "33AADCB2230M1ZP",
+          "inv": [
+            {
+              "inum": "INV203",
+              "idt": "30-11-2023",
+              "val": 5310,
+              "itms": [{"num": 1, "itm_det": {"txval": 4500, "igst": 810, "cgst": 0, "sgst": 0}}]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

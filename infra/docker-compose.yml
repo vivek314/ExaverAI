@@ -1,0 +1,30 @@
+networks:
+  xaver-net:
+    driver: bridge
+
+services:
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - ../.env
+    environment:
+      - OCR_SERVICE_URL=http://ocr-service:8001
+    networks:
+      - xaver-net
+    depends_on:
+      - ocr-service
+
+  ocr-service:
+    build:
+      context: ../ocr-service
+      dockerfile: Dockerfile
+    ports:
+      - "8001:8001"
+    env_file:
+      - ../.env
+    networks:
+      - xaver-net
